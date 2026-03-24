@@ -1,0 +1,12 @@
+{
+  "name": "rdo-zait-backend",
+  "version": "1.0.0",
+  "description": "Proxy API para o Assistente de RDO Zait",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
